@@ -1,5 +1,5 @@
 
-Hey, I am Efas. I am a Computer Science Researcher working on Brain Computer Interface, Earth System Science, Computational Intelligent Systems & High Performance Computing.
+Hey, I am Efas, A Computer Science Researcher working on Brain Computer Interface, Earth System Science, Computational Intelligent Systems & High Performance Computing.
 
 
 <!---
